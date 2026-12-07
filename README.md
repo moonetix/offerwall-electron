@@ -68,7 +68,7 @@ OPEN_WALL_IN=window npm start        # wall in its own window
 In the Moonetix dashboard:
 
 1. Open Offerwalls, your offerwall, Integration, and copy the App ID and link hash salt into `server/.env`.
-2. On the Postback page, copy the postback secret key into `server/.env` and save this postback URL:
+2. In the Postback section of your offerwall, copy the postback secret key into `server/.env` and save this postback URL:
 
 ```
 https://YOUR_HOST/moonetix/postback?user={user_id}&tx={transaction_id}&event={event_id}&status={status}&reward={reward}&payout={payout}&offer={offer_name}&hash={hash}
@@ -159,7 +159,7 @@ The smoke test starts the server in memory and the real app, records `shell.open
 1. Start the app and create a test account. It gets user ID `1` on a fresh database.
 2. In the dashboard, open Offerwalls, your offerwall, Integration. Under Integration status, use Check a link, then Test a link with user ID `1`. It must match the link your server returns.
 3. Click Earn points from a normal home connection, not a VPN or cloud machine. The wall must open, not the Link not valid page.
-4. Click **Send a test postback** with user ID `1` and status 1. You can also send one from the Postback page. Switch back to the app: the balance goes up once.
+4. Click **Send a test postback** with user ID `1` and status 1. You can also send one from the Postback section. Switch back to the app: the balance goes up once.
 5. A status 2 test uses a new `test_` transaction ID that was never credited, so nothing changes. Every attempt is listed under Reports, Postbacks.
 6. With the wall window, check on Windows, macOS and Linux that a real offer opens in the browser, not a second Electron window.
 
